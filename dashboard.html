@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Career Recommender</h1>
+
+<input
+id="skills"
+placeholder="HTML,CSS,JavaScript">
+
+<select id="interest">
+
+<option>Technology</option>
+
+<option>Design</option>
+
+<option>Business</option>
+
+<option>Data Science</option>
+
+</select>
+
+<button onclick="recommendCareer()">
+Find Career
+</button>
+
+<h3 id="result"></h3>
+
+<button onclick="saveCareer()">
+Save Result
+</button>
+
+<a href="profile.html">
+Profile
+</a>
+
+</div>
+
+<script type="module"
+src="js/dashboard.js"></script>
+
+</body>
+</html>

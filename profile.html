@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Profile</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Saved Careers</h1>
+
+<ul id="careerList"></ul>
+
+</div>
+
+<script type="module">
+
+import {
+getCareerData
+}
+from "./js/firestore.js";
+
+async function loadData(){
+
+const data =
+await getCareerData();
+
+let html = "";
+
+data.forEach(item=>{
+
+html += `
+<li>
+${item.skills}
+<br>
+${item.career}
+</li>
+`;
+
+});
+
+document.getElementById(
+"careerList"
+).innerHTML = html;
+
+}
+
+loadData();
+
+</script>
+
+</body>
+</html>
